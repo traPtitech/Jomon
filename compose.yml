@@ -39,7 +39,7 @@ services:
             - uploads
 
   db:
-    image: mariadb:10.11.4@sha256:385c0ba6270307511a511ad915350736602c33fafb3f63f663c853920424c365
+    image: mariadb:13.1.2@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c
     restart: always
     environment:
       MYSQL_ROOT_PASSWORD: password
